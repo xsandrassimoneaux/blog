@@ -72,3 +72,7 @@ Personal development log — notes, findings, and ongoing work.
 - Added CONTRIBUTING.md stub
 - Verified compatibility with latest runtime version
 - Added healthcheck endpoint stub
+
+## 2026-11-11
+- Fixed off-by-one error in loop
+- Drafted initial implementation plan for v2
