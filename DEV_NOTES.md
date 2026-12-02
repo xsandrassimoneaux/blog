@@ -81,3 +81,6 @@ Personal development log — notes, findings, and ongoing work.
 - Resolved deprecation warnings
 - Verified API endpoint response schema
 - Resolved TODO items from previous session
+
+## 2026-12-02
+- Refactored module structure for clarity
